@@ -4,7 +4,7 @@ Local Home Assistant frontend icon pack, using the `raywell:` namespace.
 
 ## Installation
 
-In Settings → Marketplace, add `https://github.com/Butterflux/casa-raywell-icons` as a dashboard/plugin repository and install. Reload the browser. Use `raywell:bedside-lamp-left` or `raywell:bedside-lamp-right` in an icon field.
+In Settings → Marketplace, add `https://github.com/raywelluk/casa-raywell-icons` as a dashboard/plugin repository and install. Reload the browser. Use `raywell:bedside-lamp-left` or `raywell:bedside-lamp-right` in an icon field.
 
 ## Development
 
